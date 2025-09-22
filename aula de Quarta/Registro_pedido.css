@@ -1,0 +1,17 @@
+.fundo-verde{
+    background-color: #5AA378 !important;
+}
+
+.verdeclaro{
+  background-color: #44E386;
+}
+
+.btn-verde {
+  background-color: #44E386 !important;
+  color: black !important;
+  border: none !important;
+}
+.btn-verde:hover {
+  background-color: #38c975 !important; 
+}
+
